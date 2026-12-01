@@ -102,10 +102,13 @@ Please cite the paper (GitHub's *Cite this repository* button gives the same ent
   title  = {What Does It Cost to Force-Close a Lightning Channel? Evidence from 974,000 Channel Closes, 2018--2026},
   author = {Saurabh Kumar},
   year   = {2026},
-  url    = {https://github.com/bitcoindatalabs/ln-force-close-costs}
+  eprint = {2611.16311},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CR},
+  doi    = {10.48550/arXiv.2611.16311},
+  url    = {https://arxiv.org/abs/2611.16311}
 }
 ```
-The arXiv identifier and DOI are added here on announcement.
 
 ## License
 MIT (see `LICENSE`).
